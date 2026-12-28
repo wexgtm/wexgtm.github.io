@@ -41,12 +41,15 @@ a{color:inherit}a:hover{color:#E9D6AF}a:focus-visible,button:focus-visible{outli
 .t2{font-size:calc(40 * var(--u))}.t3{font-size:max(17px,calc(23 * var(--u)));line-height:1.24}.t4{font-size:max(17px,calc(21 * var(--u)));line-height:1.26}.t5{font-size:calc(36 * var(--u));line-height:1.12}
 .you{font-size:calc(74 * var(--u));line-height:1.1}
 .ask{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:calc(30 * var(--u));margin-top:calc(30 * var(--u))}
+.row{display:flex;align-items:center;gap:calc(8 * var(--u))}
+.tk{all:unset;box-sizing:border-box;flex:none;display:grid;place-items:center;width:44px;height:44px;margin-left:-11px;border-radius:8px;color:#8d9bab;cursor:pointer;transition:color .3s}.tk:focus-visible{outline:2px solid var(--gold)}
+.tk svg{width:23px;height:23px;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.tk rect{transition:fill .25s,stroke .25s}.tk path{stroke:#0A1B31;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .35s var(--ease)}
+.tk:hover{color:var(--gold-lt)}.tk:hover rect{fill:rgba(214,173,98,.14)}.tk[aria-checked=true] rect{fill:var(--gold);stroke:var(--gold)}.tk[aria-checked=true] path{stroke-dashoffset:0;opacity:1}
 .ln{all:unset;box-sizing:border-box;display:flex;align-items:center;width:100%;gap:calc(22 * var(--u));padding:calc(12 * var(--u)) 0;font:500 max(18px,calc(29 * var(--u)))/1.25 var(--sans);letter-spacing:-.01em;color:#8d9bab;cursor:pointer;transition:color .35s,padding .5s var(--ease)}
 .ln:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
-.ln b{flex:none;width:15px;height:15px;box-sizing:border-box;border:1.5px solid currentColor;transform:rotate(45deg);transition:background .3s,border-color .3s,box-shadow .4s}
 .ln::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),rgba(214,173,98,.12));transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
-.ln.at{color:var(--ivory);padding-left:calc(14 * var(--u))}.ln.at::after{transform:none}.ln.at b{border-color:var(--gold)}
-.ln[aria-pressed=true]{color:var(--gold-lt)}.ln[aria-pressed=true] b{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 5px rgba(214,173,98,.2)}
+.ln.at{color:var(--ivory);padding-left:calc(14 * var(--u))}.ln.at::after{transform:none}
+.mine .ln{color:var(--gold-lt)}
 .stage{position:relative;aspect-ratio:480/340;background:radial-gradient(closest-side,rgba(47,109,154,.34),rgba(47,109,154,0))}
 .pic{position:absolute;inset:0;width:100%;height:100%;overflow:visible;opacity:0;transition:opacity .35s}.pic.at{opacity:1}
 .pic path,.pic circle{fill:none;stroke:#9db0c4;stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .1s .35s}
@@ -238,6 +241,65 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 @media (max-width:820px) and (max-height:760px){.root .wpin{--pt:254px;padding-bottom:12px}.root .walk,.root .walk.live{min-height:584px}.root .lead{font-size:19px}.qst{padding-bottom:9px}.root .qst h3{font-size:17px}.root .wmore .twig{min-height:80px;font-size:15px;margin-top:6px}.root .wtalk .play{margin-top:0}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){.fore,.in{animation:none}.case,.case *,.quote,.who p{transition:none!important;animation:none!important}.plaque,.plaque::after,.flap,.pain,.v,.pic,.pic *,.ln,.ln *,.ln::after,.sum .btn,.isl,.isl *,.btn,.btn svg,.mail{transition:none!important}}
+.ph{display:none}
+@media (max-width:820px){
+.ph{display:block}.lap,.isl,.hello .plaque{display:none!important}
+.hello{padding-top:54px!important}
+.hero{min-height:0!important}.root .hero .m5{padding-top:92px!important;padding-bottom:64px!important}.hero .btn{min-height:54px}
+.root .t1,.root .you,.root .huge{font-size:33px;line-height:1.14;letter-spacing:.05em}
+#problems,#results,#reviews,#fit{margin-top:96px!important}
+[data-sec]{scroll-margin-top:66px;scroll-margin-bottom:80px}
+/* is this you: the drawing opens under the line you tap */
+.root #problems{margin-top:44px!important}
+#problems{display:flex;flex-direction:column}.root #problems .sum{order:1;min-height:0;margin-top:8px;font-size:17px;color:var(--mist)}#problems .sum .btn{display:none}
+.root .ask{order:2;display:flex;align-items:stretch;flex-direction:column;gap:0;margin-top:14px}.ask .lines{display:contents}
+.ask li{border-top:1px solid rgba(181,192,203,.16)}.ask li:last-child{border-bottom:1px solid rgba(181,192,203,.16)}
+.row{gap:4px}.tk{height:52px;color:#aab8c5}.root .ln{min-height:52px;padding:10px 0;font-size:17.5px;color:#c2ccd6}.root .ln.at{color:var(--ivory)}.root .mine .ln{color:var(--gold-lt)}
+.root .stage{order:1;width:100%;max-width:330px;margin:0 auto;padding:0;aspect-ratio:480/310}.stage .pic{inset:6px 14px 16px;width:calc(100% - 28px);height:calc(100% - 22px)}
+/* stalled pipelines: one screen, the ball walks through all four */
+.last0{padding-top:104px!important}.last0>.dune{display:none}
+.root .walk,.root .walk.live{min-height:0;height:auto}.walk::before,.walk::after{height:96px}
+.wpin{display:none}.wtt2{display:grid;padding:0 22px}.wtt2>*{grid-area:1/1}.root .deckw .lead{font-size:26px;line-height:1.2}[data-outro2]{opacity:0}
+.card{margin:20px 22px 0;overflow:hidden;border:1px solid rgba(214,173,98,.42);border-radius:12px;background:radial-gradient(90% 58% at 50% 42%,#1b4a70,rgba(27,74,112,0)),#0b2138}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.scene{position:relative;height:300px}.scene canvas{position:absolute;inset:0;width:100%;height:100%}
+.root .cloud{margin:0;padding:9px 18px;font-family:var(--sans);font-size:15.5px;font-weight:600;letter-spacing:0}
+.told{display:grid;height:128px;padding:0 20px}.told>*,.told1>p,.told1>ul{grid-area:1/1}.told1{display:grid;align-content:start}
+.root .told .pain{position:relative;left:0;bottom:auto;width:auto;max-width:none;align-self:start;justify-self:start;margin:4px 0 0;padding:11px 16px 12px;font-size:16.5px;opacity:var(--b,0);transform:none;transition:border-color .4s}.told .pain::after{display:none}
+.root .told .twig{align-self:start;margin:0;font-size:16.5px;opacity:var(--f,0);transform:translateY(calc((1 - var(--f,0)) * 10px))}.root .told .twig li{padding:6px 0 6px 30px}
+.tabs{display:flex;align-items:center;gap:4px;margin:12px 22px 0}
+.tabs [data-tab]{all:unset;position:relative;flex:1;min-height:46px;display:grid;place-items:center;font-size:15px;font-weight:500;color:#b7c3cf;cursor:pointer;transition:color .4s}
+.tabs [data-tab]::before,.tabs [data-tab]::after{content:"";position:absolute;left:3px;right:3px;top:3px;height:2px;border-radius:2px;background:rgba(181,192,203,.3)}.tabs [data-tab]::after{background:var(--gold);transform:scaleX(var(--g,0));transform-origin:left}
+.tabs [data-tab].at{color:var(--gold-lt)}.tabs button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;border-radius:4px}
+.root .tabs .play{position:static;flex:none;margin:0 0 0 6px;width:44px;height:44px}
+/* how we work */
+.root .dawn{margin-top:64px!important;padding:150px 0 170px!important}.dawn>.dune:first-of-type{height:210px!important}.dawn>.dune:last-child{bottom:-60px!important;height:220px!important}.day{top:176px;bottom:52px}
+.root .huge{flex-wrap:nowrap;gap:.34em;padding:0 22px}.track{margin-top:6px}.root .verbs{height:112px!important;margin-top:22px}.rail{margin-top:8px}.rail .play{margin-top:8px}
+.root .v b{font-size:26px}.v span{font-size:17px}
+#results{margin-top:120px!important}
+/* results: swipe */
+.cases{flex-direction:row;gap:12px;height:auto;margin:14px -22px 0;padding:0 22px 2px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 22px;scrollbar-width:none}.cases::-webkit-scrollbar{display:none}
+.root .case,.root .case.at{flex:none;width:min(330px,calc(100vw - 66px));padding:16px 20px 14px;scroll-snap-align:center;border-radius:12px;box-shadow:none}
+.case .fig,.case.at .fig{font-size:66px}.root .case .did{margin-top:6px;font-size:17.5px}.root .case .cx{margin-top:6px;font-size:15.5px}.root .case .kit{margin-top:8px}.kit li{font-size:16px}.kit li+li{margin-top:3px}
+.art,.case.at .art{flex:none;height:178px;max-height:none;margin:10px 0 0;overflow:visible}.art text{font-size:29px}.c-rag .art text:nth-last-of-type(2){transform:translateX(-14px)}.c-rag .art text:last-of-type{transform:translateX(26px)}.case .lab{padding-top:10px;margin-top:auto!important}
+.also{margin-top:20px;gap:5px}.names{gap:0 20px}.root .names{margin-top:0;font-size:16.5px;line-height:1.5}.root .names .more{margin-top:2px;font-size:15px;line-height:1.4}
+/* reviews, who we work with */
+.root .quotes{margin-top:20px}.root .quote{padding-top:54px}.root .quote blockquote{font-size:16.5px;line-height:1.5}.quote::before{width:56px;height:42px}.root .by{margin-top:16px;font-size:16px}.turn{margin-top:18px}
+.root .orbit{height:318px;margin-top:4px}.orb>span{left:-28px;top:-28px;width:56px;height:56px}
+.root .count{margin-top:14px;gap:9px}.count li{font-size:16.5px;line-height:1.4}.count li::before{margin-top:8px}
+/* contact */
+.last{margin-top:44px!important;padding-top:64px!important}.root .talk{gap:22px}.root .m4{font-size:28px!important}.talk .plaque.big{display:none}
+.root .letter{padding:18px 18px 20px;font-size:16.5px}.root .letter .subj{margin-bottom:12px;padding-bottom:12px}.letter input{font-size:16.5px;min-height:34px}
+.picked li{display:none}.picked li.in1,.more1 .picked li{display:block}.picked button{padding:7px 0}.root .letter .lead1{display:none}.root .has1 .lead1,.root .more1 .lead1{display:block}
+.addq{all:unset;display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:4px;color:var(--gold-lt);font-weight:500;text-decoration:underline;text-decoration-color:rgba(214,173,98,.5);text-underline-offset:5px;cursor:pointer}.addq:focus-visible{outline:2px solid var(--gold);border-radius:4px}
+.post{margin-top:16px}.post .btn{flex:1 1 28%;justify-content:center;min-height:48px;padding:0 10px}.post [data-app]{order:-1;flex:1 0 100%;min-height:54px;background:linear-gradient(100deg,#CDA259,#DDB973 60%,#D6AD62);border:0;color:#081629;font-size:17px}.post .pri{background:none;border:1px solid rgba(246,243,234,.36);color:var(--ivory);box-shadow:none}
+.last footer{padding-top:44px!important;padding-bottom:40px!important}
+/* one button within reach of the thumb */
+.tap{position:fixed;z-index:9;left:0;right:0;bottom:0;padding:26px 22px calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(rgba(6,17,32,0),rgba(6,17,32,.88) 46%);pointer-events:none;transform:translateY(110%);visibility:hidden;transition:transform .5s var(--ease),visibility .5s}.tap.up{transform:none;visibility:visible}
+.tap a{pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:12px;min-height:54px;border-radius:4px;background:linear-gradient(100deg,#CDA259,#DDB973 60%,#D6AD62);color:#081629;font-size:17px;font-weight:600;text-decoration:none;box-shadow:0 14px 30px -14px #000}
+}
+@media (max-width:820px) and (max-height:700px){.scene{height:206px}.told{height:108px}.root .deckw .lead{font-size:21px}.card{margin-top:12px}.root .told .twig,.root .told .pain{font-size:15px}.root .told .twig li{padding:4px 0 4px 30px}.tabs{margin-top:6px}.root .hero .m5{padding-top:56px!important;padding-bottom:40px!important}}
+@media (prefers-reduced-motion:reduce){.tap,.card{transition:none}}
 </style>
 </head>
 <body>
@@ -255,7 +317,7 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 </header>
 <div class="wrap start hello"><a href="#contact" class="plaque" aria-label="Contact: contact@wexgtm.com"><svg class="env" aria-hidden="true" viewBox="0 0 30 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2 8V22H28V8"></path><path class="flap" d="M2 8L15 17L28 8"></path></svg><span>contact@wexgtm.com</span></a></div>
 
-<section style="position: relative; min-height: calc(760 * var(--u)); display: flex; align-items: center">
+<section class="hero" style="position: relative; min-height: calc(760 * var(--u)); display: flex; align-items: center">
 <img class="fore" aria-hidden="true" src="assets/ribbon.webp" alt="" style="right: -15%; top: calc(-190 * var(--u)); width: 66%; min-width: 620px; height: auto">
 <div class="wrap m5" style="width: 100%; max-width: calc(1240 * var(--u) + 2 * var(--gut)); box-sizing: border-box; padding-bottom: calc(120 * var(--u))">
 <h1 class="brand in" style="animation-delay: 0.1s"><img src="assets/wex-gtm-logo.webp" alt="Wex GTM"></h1>
@@ -272,12 +334,12 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 <h2 class="cap you" data-rise="">Is this you?</h2>
 <div class="ask" data-ask="">
 <ul class="lines" data-rise="">
-<li><button type="button" class="ln at" data-q="" aria-pressed="false"><b></b><span>All our clients come from referrals.</span></button></li>
-<li><button type="button" class="ln" data-q="" aria-pressed="false"><b></b><span>Our deals stay small.</span></button></li>
-<li><button type="button" class="ln" data-q="" aria-pressed="false"><b></b><span>Big companies don't take us seriously.</span></button></li>
-<li><button type="button" class="ln" data-q="" aria-pressed="false"><b></b><span>We don't know what to charge.</span></button></li>
-<li><button type="button" class="ln" data-q="" aria-pressed="false"><b></b><span>We're not sure which market to go after.</span></button></li>
-<li><button type="button" class="ln" data-q="" aria-pressed="false"><b></b><span>We get meetings, but few of them close.</span></button></li>
+<li class="row"><button type="button" class="tk" data-tick="" role="checkbox" aria-checked="false" aria-label="This is us: All our clients come from referrals." title="Tick if this is you"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="4.5"></rect><path pathLength="1" d="M6.6 12.4l3.7 3.8 7.2-8"></path></svg></button><button type="button" class="ln at" data-q=""><span>All our clients come from referrals.</span></button></li>
+<li class="row"><button type="button" class="tk" data-tick="" role="checkbox" aria-checked="false" aria-label="This is us: Our deals stay small." title="Tick if this is you"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="4.5"></rect><path pathLength="1" d="M6.6 12.4l3.7 3.8 7.2-8"></path></svg></button><button type="button" class="ln" data-q=""><span>Our deals stay small.</span></button></li>
+<li class="row"><button type="button" class="tk" data-tick="" role="checkbox" aria-checked="false" aria-label="This is us: Big companies don't take us seriously." title="Tick if this is you"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="4.5"></rect><path pathLength="1" d="M6.6 12.4l3.7 3.8 7.2-8"></path></svg></button><button type="button" class="ln" data-q=""><span>Big companies don't take us seriously.</span></button></li>
+<li class="row"><button type="button" class="tk" data-tick="" role="checkbox" aria-checked="false" aria-label="This is us: We don't know what to charge." title="Tick if this is you"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="4.5"></rect><path pathLength="1" d="M6.6 12.4l3.7 3.8 7.2-8"></path></svg></button><button type="button" class="ln" data-q=""><span>We don't know what to charge.</span></button></li>
+<li class="row"><button type="button" class="tk" data-tick="" role="checkbox" aria-checked="false" aria-label="This is us: We're not sure which market to go after." title="Tick if this is you"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="4.5"></rect><path pathLength="1" d="M6.6 12.4l3.7 3.8 7.2-8"></path></svg></button><button type="button" class="ln" data-q=""><span>We're not sure which market to go after.</span></button></li>
+<li class="row"><button type="button" class="tk" data-tick="" role="checkbox" aria-checked="false" aria-label="This is us: We get meetings, but few of them close." title="Tick if this is you"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.8" y="1.8" width="20.4" height="20.4" rx="4.5"></rect><path pathLength="1" d="M6.6 12.4l3.7 3.8 7.2-8"></path></svg></button><button type="button" class="ln" data-q=""><span>We get meetings, but few of them close.</span></button></li>
 </ul>
 <div class="stage" data-stage="" aria-hidden="true">
 <svg class="pic at" viewBox="0 0 480 340"><g class="bad"><path pathLength="1" d="M112 40C250 40 240 170 330 170H470"></path></g><g class="fx"><path pathLength="1" d="M112 126C220 126 250 170 330 170H470"></path><path pathLength="1" d="M112 214C220 214 250 170 330 170H470"></path><path pathLength="1" d="M112 300C250 300 240 170 330 170H470"></path><path pathLength="1" class="fat" d="M330 170H470"></path></g><g class="wd"><text x="0" y="46">Referrals</text><text x="378" y="150">Pipeline</text><g class="fx"><text x="0" y="132">Outbound</text><text x="0" y="220">LinkedIn</text><text x="0" y="306">Partners</text></g></g></svg>
@@ -291,7 +353,7 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 <p class="sum" data-rise=""><span data-sum="" aria-live="polite">Tick the ones that sound like you.</span> <a class="btn pri" data-go="" tabindex="-1" href="#contact">Let's fix that <svg aria-hidden="true" width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h16M11 1l5 5-5 5"></path></svg></a></p>
 </section>
 
-<section style="position: relative; padding-top: calc(430 * var(--u))">
+<section class="last0" style="position: relative; padding-top: calc(430 * var(--u))">
 <img class="dune" aria-hidden="true" src="assets/dunes-rise.webp" alt="" style="top: calc(-10 * var(--u)); height: calc(560 * var(--u))">
 <div class="walk beat" id="framework" data-sec="framework" data-walk="">
 <div class="wpin" data-pin=""><div class="wglow" data-glow=""></div><div class="mind" aria-hidden="true"><i data-puff="1"></i><i data-puff="2"></i></div><canvas data-map="" aria-hidden="true"></canvas><div class="mind" aria-hidden="true"><i data-puff="0"></i><div class="cloud" data-cloud=""><b></b></div></div>
@@ -305,6 +367,16 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 </ol>
 <button type="button" class="play" data-wplay="" aria-label="Pause"><svg class="go2" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"></path></svg><svg class="go1" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M3 1l10 6-10 6z"></path></svg></button>
 </div>
+</div>
+<div class="deckw ph" data-deckw="">
+<div class="wtt2"><h2 class="cap lead" data-intro2="">Stalled pipelines break at one of four questions.</h2><p class="cap lead" data-outro2="">Fix the break and the deal rolls through.</p></div>
+<div class="card" data-deck=""><div class="scene"><div class="mind" aria-hidden="true"><i data-puff="1"></i><i data-puff="2"></i></div><canvas aria-hidden="true"></canvas><div class="mind" aria-hidden="true"><i data-puff="0"></i><div class="cloud"><b></b></div></div></div><div class="told">
+<div class="told1" data-told=""><h3 class="vh">Who should you sell to?</h3><p class="pain" data-pain="4"><span>We're not sure which market to go after.</span></p><ul class="twig"><li>Customer profile</li><li>Segments</li><li>Market size</li></ul></div>
+<div class="told1" data-told=""><h3 class="vh">What do you sell, and for how much?</h3><p class="pain" data-pain="1,3"><span>Our deals stay small.</span></p><ul class="twig"><li>Offer ladder</li><li>Bundles</li><li>Pricing benchmarks</li></ul></div>
+<div class="told1" data-told=""><h3 class="vh">How do you reach them?</h3><p class="pain" data-pain="0"><span>All our clients come from referrals.</span></p><ul class="twig"><li>Outbound</li><li>LinkedIn</li><li>Partners and referrals</li></ul></div>
+<div class="told1" data-told=""><h3 class="vh">How do you close deals?</h3><p class="pain" data-pain="5,2"><span>We get meetings, but few of them close.</span></p><ul class="twig"><li>Funnel stages</li><li>Qualification</li><li>Proposals</li></ul></div>
+</div></div>
+<div class="tabs"><button type="button" data-tab="">Who</button><button type="button" data-tab="">What</button><button type="button" data-tab="">Reach</button><button type="button" data-tab="">Close</button><button type="button" class="play" data-pplay="" aria-label="Pause"><svg class="go2" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"></path></svg><svg class="go1" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M3 1l10 6-10 6z"></path></svg></button></div>
 </div>
 </div>
 </section>
@@ -400,7 +472,7 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 <p class="subj"><span>Subject</span> <b data-subj="">A free 30-minute call</b></p>
 <p>Hi Wex GTM,</p>
 <p>I'm <input type="text" data-name="" placeholder="your name" aria-label="Your name" autocomplete="name"> from <input type="text" data-firm="" placeholder="your company" aria-label="Your company" autocomplete="organization">.</p>
-<p data-lead="">Here's where we're stuck:</p>
+<p class="lead1" data-lead="">Here's where we're stuck:</p>
 <ul class="picked">
 <li data-li=""><button type="button" data-t="" aria-pressed="false"><b></b><span>All our clients come from referrals. What else could work?</span></button></li>
 <li data-li=""><button type="button" data-t="" aria-pressed="false"><b></b><span>Our deals stay small. How do we grow them?</span></button></li>
@@ -409,13 +481,15 @@ h1{font-size:40px!important}.m2{font-size:18px!important}.m3{font-size:25px!impo
 <li data-li=""><button type="button" data-t="" aria-pressed="false"><b></b><span>We're not sure which market to go after. Where can we win first?</span></button></li>
 <li data-li=""><button type="button" data-t="" aria-pressed="false"><b></b><span>We get meetings, but few of them close. Where do they drop off?</span></button></li>
 </ul>
+<button type="button" class="addq ph" data-addq="" aria-expanded="false">Add what's stuck</button>
 <p>Can we set up the free 30-minute call?</p>
-<div class="post"><a class="btn pri" data-gmail="" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact@wexgtm.com">Send with Gmail</a><a class="btn sec" data-outlook="" target="_blank" rel="noopener" href="https://outlook.office.com/mail/deeplink/compose?to=contact@wexgtm.com">Outlook</a><a class="btn sec" data-app="" href="mailto:contact@wexgtm.com">Mail app</a><button type="button" class="btn sec" data-copy="">Copy</button></div>
+<div class="post"><a class="btn pri" data-gmail="" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact@wexgtm.com"><span class="lap">Send with Gmail</span><span class="ph">Gmail</span></a><a class="btn sec" data-outlook="" target="_blank" rel="noopener" href="https://outlook.office.com/mail/deeplink/compose?to=contact@wexgtm.com">Outlook</a><a class="btn sec" data-app="" href="mailto:contact@wexgtm.com"><span class="lap">Mail app</span><span class="ph">Send the email</span></a><button type="button" class="btn sec" data-copy="">Copy</button></div>
 </div>
 </div>
 <footer class="wrap" style="padding-top: calc(120 * var(--u)); padding-bottom: 104px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 40px; font-size: 14px; color: #d3dbe2"><span>Wex GTM | Go-to-market advisory</span><span>© 2026 Wex GTM</span></footer>
 </section>
 
+<div class="tap ph" data-tap=""><a href="#contact"><span data-taps="">Get in touch</span> <svg aria-hidden="true" width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M0 6h16M11 1l5 5-5 5"></path></svg></a></div>
 <nav class="isl" data-isl="" aria-label="Floating menu">
 <button type="button" data-w="" aria-expanded="false" aria-label="Open the section menu"><img src="assets/monogram.png" alt=""></button>
 <span class="now" data-now="" aria-hidden="true">Menu</span>
@@ -517,14 +591,22 @@ const ts = [...root.querySelectorAll('[data-t]')], pains = [...root.querySelecto
 const el = (k) => root.querySelector('[data-' + k + ']');
 const nameIn = el('name'), firmIn = el('firm'), subj = el('subj');
 const said = qs.map((q) => q.textContent.trim()), full = ts.map((t) => t.textContent.trim()), usual = pains.map((p) => p.textContent.trim());
-const picks = qs.map(() => false);
+const picks = qs.map(() => false), ticks = [...root.querySelectorAll('[data-tick]')];
 let timer = 0, note = '';
-const show = (i) => { qs.forEach((q, n) => q.classList.toggle('at', n === i)); pics.forEach((q, n) => q.classList.toggle('at', n === i)); };
+const phone = () => window.innerWidth <= 820;
+const list = root.querySelector('.lines'), stage = el('stage'), rows = [...list.children];
+const place6 = (i) => { rows.forEach((x, n) => { x.style.order = phone() ? String(n * 2) : ''; }); stage.style.order = phone() ? String(Math.max(0, i) * 2 + 1) : ''; };
+const open6 = (i) => {
+const all = [...rows, stage], was = all.map((x) => x.offsetTop); place6(i);
+if (!still.matches) all.forEach((x, n) => { const d = was[n] - x.offsetTop; if (x === stage) x.animate([{ opacity: 0, transform: 'translateY(-12px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.7,.2,1)' }); else if (d) x.animate([{ transform: 'translateY(' + d + 'px)' }, { transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.7,.2,1)' }); });
+};
+let lit = 0;
+const show = (i) => { if (phone() && i !== lit) { lit = i; open6(i); } lit = i; qs.forEach((q, n) => q.classList.toggle('at', n === i)); pics.forEach((q, n) => q.classList.toggle('at', n === i)); };
 const rest = () => { clearInterval(timer); timer = -1; };
 const sync = () => {
 const mine = picks.map((p, i) => (p ? i : -1)).filter((i) => i >= 0), n = mine.length;
 picks.forEach((p, i) => {
-qs[i].setAttribute('aria-pressed', String(p));
+ticks[i].setAttribute('aria-checked', String(p)); ticks[i].parentNode.classList.toggle('mine', p);
 ts[i].setAttribute('aria-pressed', String(p));
 });
 pains.forEach((p, i) => {
@@ -532,6 +614,8 @@ const hit = p.getAttribute('data-pain').split(',').map(Number).find((k) => picks
 p.classList.toggle('mine', hit !== undefined);
 p.firstElementChild.textContent = hit !== undefined ? said[hit] : usual[i];
 });
+[...root.querySelectorAll('[data-li]')].forEach((x, i) => x.classList.toggle('in1', picks[i])); root.querySelector('.letter').classList.toggle('has1', n > 0);
+el('taps').textContent = n ? 'Get in touch about ' + (n === 1 ? 'this' : 'these ' + n) : 'Get in touch';
 sum.textContent = n ? (n === 6 ? 'All six sound like you.' : n + ' of 6 ' + (n === 1 ? 'sounds' : 'sound') + ' like you.') : 'Tick the ones that sound like you.';
 sum.parentNode.classList.toggle('has', n > 0);
 go.tabIndex = n ? 0 : -1;
@@ -547,9 +631,10 @@ el('app').href = 'mailto:' + to + '?subject=' + t + '&body=' + b;
 };
 const flip = (i) => { picks[i] = !picks[i]; sync(); };
 qs.forEach((q, i) => {
-on(q, 'pointerenter', (e) => { if (e.pointerType === 'mouse') { rest(); show(i); } });
-on(q, 'focus', () => { rest(); show(i); });
-on(q, 'click', () => { rest(); show(i); flip(i); });
+on(q.parentNode, 'pointerenter', (e) => { if (e.pointerType === 'mouse' && !phone()) { rest(); show(i); } });
+on(q, 'focus', () => { if (phone()) return; rest(); show(i); });
+on(q, 'click', () => { rest(); show(i); });
+on(ticks[i], 'click', () => { rest(); flip(i); });
 });
 ts.forEach((t, i) => on(t, 'click', () => flip(i)));
 [nameIn, firmIn].forEach((f) => on(f, 'input', sync));
@@ -559,7 +644,14 @@ const done = (ok) => { copy.textContent = ok ? 'Copied' : 'Press Ctrl+C'; setTim
 const text = 'To: contact@wexgtm.com\nSubject: ' + subj.textContent + '\n\n' + note;
 if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => done(true), () => done(false)); else done(false);
 });
-sync();
+sync(); place6(0);
+on(window, 'resize', () => { place6(lit); sync(); });
+const addq = el('addq');
+on(addq, 'click', () => { const v = root.querySelector('.letter').classList.toggle('more1'); addq.setAttribute('aria-expanded', String(v)); addq.textContent = v ? 'Done' : "Add what's stuck"; });
+// the thumb button shows once the first one has scrolled away, and leaves at the contact section
+{ const tap = el('tap'), first1 = root.querySelector('.hero .pri'), end1 = el('sec') && root.querySelector('#contact'), out = new Map([[first1, true], [end1, false]]);
+const see1 = new IntersectionObserver((es) => { es.forEach((e) => out.set(e.target, e.isIntersecting)); tap.classList.toggle('up', !out.get(first1) && !out.get(end1)); }, { rootMargin: '0px 0px -12% 0px' });
+see1.observe(first1); see1.observe(end1); off.push(() => see1.disconnect()); }
 // how we work: one value from 0 to 4 draws the whole picture
 const hw = root.querySelector('[data-hw]'), scrub = el('scrub'), stops = [...root.querySelectorAll('[data-stop]')], verbs = [...root.querySelectorAll('.v')];
 let val = 0, move = 0;
@@ -667,6 +759,7 @@ visit.observe(ring);
 off.push(() => { visit.disconnect(); clearInterval(beat); cancelAnimationFrame(spin); });
 // one unhurried pass through the six when the section arrives, then it waits
 const tour = new IntersectionObserver((es) => {
+if (phone() && es[0].isIntersecting && !timer) { rest(); pics[lit].classList.remove('at'); void pics[lit].getBoundingClientRect(); requestAnimationFrame(() => requestAnimationFrame(() => pics[lit].classList.add('at'))); return; }
 if (!es[0].isIntersecting || timer || still.matches || root.offsetHeight < window.innerHeight + 80) return;
 let n = 0;
 timer = setInterval(() => { n += 1; show(n % 6); if (n === 6) rest(); }, 1900);
@@ -675,7 +768,9 @@ tour.observe(askBox);
 off.push(() => { clearInterval(timer); tour.disconnect(); });
 // ---------- the walk: a deal (the ball) crosses four platforms, each one built in turn. It plays by itself; the steps take over
 {
-const walk = el('walk'), pin = el('pin'), cv = el('map'), g = cv.getContext('2d');
+const walk = el('walk'), pin = el('pin'), cv = el('map'), g0 = cv.getContext('2d');
+const deck = el('deck'), cv1 = deck.querySelector('canvas'), g1 = cv1.getContext('2d'), told = [...deck.querySelectorAll('[data-told]')], tabs1 = [...walk.querySelectorAll('[data-tab]')], pbtn = el('pplay'), intro2 = el('intro2'), outro2 = el('outro2');
+let g = g0, mob = false, roof = 126;
 const says = [...walk.querySelectorAll('[data-say]')], hops = [...walk.querySelectorAll('[data-hop]')], intro = el('intro'), outro = el('outro'), asks = walk.querySelector('.qsts'), glow = el('glow');
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, t) => a + (b - a) * t, sm = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); };
 const IN = 0.9, ST = 1.45, OUT = 1, LEN = IN + ST * 4 + OUT;
@@ -695,10 +790,20 @@ return (2 * s3 - 3 * s2 + 1) * a[1] + (s3 - 2 * s2 + s) * h * TAN[n - 1] + (3 * 
 const seenV = new Map(), put = (e, k, v) => { let m = seenV.get(e); if (!m) seenV.set(e, (m = {})); if (m[k] === v) return; m[k] = v; if (k[0] === '-') e.style.setProperty(k, v); else if (k[0] === '.') e.classList.toggle(k.slice(1), v); else if (k === 'aria-expanded') e.setAttribute(k, String(v)); else e.style[k] = v; };
 let W = 0, H = 0, U = 20, OX = 0, OY = 0, live = false, seenW = false, raf = 0;
 let clock = 0, pos = 0, last = 0, stop = -1, wait5 = 0, fly = null, halted = still.matches, idle = still.matches;
-const btn = el('wplay'), mark2 = () => { btn.classList.toggle('off', halted); btn.setAttribute('aria-label', halted ? 'Play' : 'Pause'); };
+const btn = el('wplay'), mark2 = () => { btn.classList.toggle('off', halted); btn.setAttribute('aria-label', halted ? 'Play' : 'Pause'); pbtn.classList.toggle('off', halted); pbtn.setAttribute('aria-label', halted ? 'Play' : 'Pause'); };
+on(pbtn, 'click', () => btn.click());
 on(btn, 'click', () => { halted = !halted; if (halted) stop = -1; if (!halted) { if (idle) { idle = false; clock = 0; pos = 0; } wait5 = 0; } mark2(); });
 let k = 1, ease = 1, slowN = 0, pad = 300, cuts = [];
 const fit = () => {
+mob = window.innerWidth <= 820; swap(mob ? home2 : home1);
+if (mob) {
+live = window.innerHeight < 2600 && root.offsetHeight > window.innerHeight + 80; walk.classList.toggle('live', live); g = g1; roof = 74;
+W = cv1.clientWidth; H = cv1.clientHeight; if (!W) return; pad = H - 4; k = Math.min(window.devicePixelRatio || 1, 2) * ease; cv1.width = W * k; cv1.height = H * k; g.setTransform(k, 0, 0, k, 0, 0);
+const f1 = g.createLinearGradient(0, H - 46, 0, H); f1.addColorStop(0, 'rgba(0,0,0,0)'); f1.addColorStop(1, 'rgba(0,0,0,1)'); cuts = [[0, H - 46, W, 46, f1]];
+if (idle) { idle = false; clock = good(0); pos = spot(clock); }
+read(); draw(performance.now()); return;
+}
+g = g0; roof = 126;
 walk.classList.remove('live');
 live = window.innerHeight < 2600 && root.offsetHeight > window.innerHeight + 80;
 walk.classList.toggle('live', live);
@@ -721,9 +826,10 @@ if (halted && stop < 0) return;
 clock += dt * 0.83; if (clock >= END) clock = 0;
 pos = spot(clock);
 };
+let refit = false;
 const read = () => {
 if (!live || idle) { S.p = [1, 1, 1, 1]; S.d = [0, 0, 0, 0]; S.h = 1; S.q = 1; S.cur = 3; put(intro, 'opacity', '1'); put(outro, 'opacity', '0'); put(glow, 'opacity', '1'); put(cv, 'opacity', '1'); put(asks, '.on', false); says.forEach((e) => { put(e, '.at', false); put(e, '.ok', false); put(e, '--g', '0'); }); return; }
-const y = pos, veil = fly ? 1 : Math.min(sm(0, 0.5, clock), 1 - sm(END - 0.5, END, clock)); put(cv, 'opacity', veil.toFixed(3));
+const y = pos, veil = fly ? 1 : Math.min(sm(0, 0.5, clock), 1 - sm(END - 0.5, END, clock)); put(mob ? cv1 : cv, 'opacity', veil.toFixed(3));
 S.h = cl(y / IN); S.q = cl((y - IN - ST * 4) / (OUT * 0.8)); S.cur = -1;
 let stuck = 0;
 const lead = fly ? fly.i : S.q > 0.12 || y < IN * 0.75 ? -1 : Math.min(3, Math.max(0, Math.floor((y - IN) / ST)));
@@ -737,13 +843,16 @@ const bad = (i ? sm(0, 0.07, p) : sm(0.6, 0.95, S.h)) * (1 - sm(0.46, 0.55, p)),
 put(e, '--b', bad.toFixed(2)); put(e, '--f', good.toFixed(2)); 
 put(e, '.ok', S.d[i] < 0.3); put(e, '.at', i === lead); put(hops[i], 'aria-expanded', i === lead);
 put(e, '--g', cl(raw).toFixed(3));
+if (mob) { put(told[i], '--b', bad.toFixed(2)); put(told[i], '--f', good.toFixed(2)); put(told[i], 'visibility', bad + good > 0.01 ? 'visible' : 'hidden'); put(tabs1[i], '--g', cl(raw).toFixed(3)); put(tabs1[i], '.at', i === lead); }
 if (raw > 0 && raw < 1) stuck = S.d[i] * sm(0, 0.12, p);
 });
 put(intro, 'opacity', (S.q > 0 ? 1 - sm(0.15, 0.4, S.q) : Math.max(veil, S.h > 0.1 ? 1 : 0)).toFixed(3)); put(outro, 'opacity', (sm(0.4, 0.7, S.q) * veil).toFixed(3));
+if (mob) { put(intro2, 'opacity', (1 - sm(0.15, 0.4, S.q) * veil).toFixed(3)); put(outro2, 'opacity', (sm(0.4, 0.7, S.q) * veil).toFixed(3)); }
 put(glow, 'opacity', (1 - 0.75 * stuck).toFixed(2));
 };
 // a step plays its own scene, stuck to fixed, and stays there for five seconds before the walk goes on
-hops.forEach((b, i) => on(b, 'click', () => {
+[...hops, ...tabs1].forEach((b, n) => on(b, 'click', () => {
+const i = n % 4;
 wait5 = 0;
 if (still.matches) { idle = false; fly = null; clock = good(i); pos = spot(clock); if (!halted) wait5 = 5; if (!raf) raf = requestAnimationFrame(loop); return; }
 const to = from(i) + 0.25, b2 = spot(to); stop = good(i);
@@ -771,7 +880,7 @@ q = g.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r * 1.05); 
 const tags = [], tag = (x, y, z, s, a = 1, hot) => { if (a > 0.02) tags.push([X(x, y), Y(x, y, z), s, a, hot]); };
 const face = getComputedStyle(root).fontFamily;
 const drawTags = () => {
-const f = cl(U * 0.6, 13, 17); g.font = '600 ' + f + 'px ' + face; g.textAlign = 'center'; g.textBaseline = 'middle';
+const f = mob ? 12 : cl(U * 0.6, 13, 17); g.font = '600 ' + f + 'px ' + face; g.textAlign = 'center'; g.textBaseline = 'middle';
 tags.forEach(([x0, y, s, a, h]) => {
 const w = g.measureText(s).width + f * 1.1, x = cl(x0, w / 2 + 8, W - w / 2 - 8), k = f * 1.62;
 g.globalAlpha = cl(a); g.beginPath(); if (g.roundRect) g.roundRect(x - w / 2, y - k / 2, w, k, 4); else g.rect(x - w / 2, y - k / 2, w, k);
@@ -793,7 +902,7 @@ return { x: mix(a[1], b[1], e), y: mix(a[2], b[2], e), base: mix(a[3], b[3], t <
 };
 // camera: the whole plan, then each platform, then the whole plan
 const view = () => {
-const wide = W >= 821, bot = pad - 4, a = wide ? { x: W * 0.705, y: (H + 22) / 2, w: W * 0.54, h: H - 330 } : { x: W / 2, y: (126 + bot) / 2, w: W - 16, h: bot - 126 };
+const wide = W >= 821, bot = pad - 4, a = wide ? { x: W * 0.705, y: (H + 22) / 2, w: W * 0.54, h: H - 330 } : { x: W / 2, y: (roof + bot) / 2, w: W - 16, h: bot - roof };
 const all = { x: wide ? W * 0.72 : a.x, y: a.y - (wide ? 20 : 8), u: Math.min(a.w / (wide ? 43 : 41), (a.h + (wide ? 50 : 22)) / 45), cx: 7.6, cy: 14.6 };
 const at = (i) => { const c = C[i]; return { x: a.x, y: a.y, u: Math.min(a.w / 22, a.h / 17), cx: (c[0] - c[1]) * 0.866 - (i === 2 && wide ? 0.5 : 0), cy: (c[0] + c[1]) * 0.5 - c[2] - 0.5 }; };
 const bl = (m, n, t) => ({ x: mix(m.x, n.x, t), y: mix(m.y, n.y, t), u: Math.exp(mix(Math.log(m.u), Math.log(n.u), t)), cx: mix(m.cx, n.cx, t), cy: mix(m.cy, n.cy, t) });
@@ -803,10 +912,12 @@ else if (S.p[0] === 0) r = bl(all, at(0), still.matches ? (S.h > 0.5 ? 1 : 0) : 
 else { let i = 0; for (let k = 0; k < 4; k++) if (S.p[k] > 0) i = k; r = i < 3 ? bl(at(i), at(i + 1), sm(0.82, 1, S.p[i])) : at(3); }
 U = r.u; OX = r.x - r.cx * U; OY = r.y - r.cy * U;
 };
-let froze = 0, refit = false;
+let froze = 0;
 // the ball's thought: a cloud floating over the scene, trailing softly behind the ball
-const cloud = el('cloud'), words = cloud.querySelector('b'), puffs = [0, 1, 2].map((n) => pin.querySelector('[data-puff="' + n + '"]')), asksQ = ['Who should I sell to?', 'What do I sell, and for how much?', 'How do I reach them?', 'How do I close deals?'];
-const mind = { x: 0, y: 0, bx: 0, by: 0, o: 0, i: -1, on: false };
+let cloud = el('cloud'), words = cloud.querySelector('b'), puffs = [0, 1, 2].map((n) => pin.querySelector('[data-puff="' + n + '"]')), asksQ = ['Who should I sell to?', 'What do I sell, and for how much?', 'How do I reach them?', 'How do I close deals?'];
+let mind = { x: 0, y: 0, bx: 0, by: 0, o: 0, i: -1, on: false };
+const home1 = { cloud, words, puffs, mind }, home2 = { cloud: deck.querySelector('.cloud'), words: deck.querySelector('.cloud b'), puffs: [0, 1, 2].map((n) => deck.querySelector('[data-puff="' + n + '"]')), mind: { x: 0, y: 0, bx: 0, by: 0, o: 0, i: -1, on: false } };
+const swap = (c) => { cloud = c.cloud; words = c.words; puffs = c.puffs; mind = c.mind; };
 const think = (dt) => {
 const i = fly ? -1 : S.cur, p = i >= 0 ? S.p[i] : 0, end = i === 3 ? 1 - sm(0, 0.12, S.q) : 1 - sm(0.86, 0.96, p);
 const want = live && !idle && i >= 0 && (i === 0 || p > 0.03) && end > 0.5 ? 1 : 0;
@@ -816,7 +927,7 @@ mind.o += (show - mind.o) * (1 - Math.exp(-dt * (show ? 5 : 9))); if (mind.o < 0
 put(cloud, 'opacity', mind.o.toFixed(3)); puffs.forEach((q, n) => put(q, 'opacity', (mind.o * cl(mind.o * 3 - (2 - n) * 0.5)).toFixed(3)));
 if (!mind.o || !spotB) return;
 const wide = W >= 821, off = wide ? -70 : 0, bx = X(spotB.x, spotB.y), by = Y(spotB.x, spotB.y, spotB.base) - U * 1.5 + off;
-const mid = wide ? W * 0.705 : W / 2, half = (mind.w || 200) / 2 + 14, gx = cl(mix(mid, bx, 0.6), wide ? W * 0.46 + half : half, W - half), gy = (wide ? 92 : 103) + off + (wide ? H * 0.035 : 0);
+const mid = wide ? W * 0.705 : W / 2, half = (mind.w || 200) / 2 + 14, gx = cl(mix(mid, bx, 0.6), wide ? W * 0.46 + half : half, W - half), gy = (wide ? 92 : mob ? 38 : 103) + off + (wide ? H * 0.035 : 0);
 if (!mind.on) { mind.x = gx; mind.y = gy; mind.bx = bx; mind.by = by; mind.on = true; }
 const s = 1 - Math.exp(-dt * 2.4), q2 = 1 - Math.exp(-dt * 4); mind.x += (gx - mind.x) * s; mind.y += (gy - mind.y) * s; mind.bx += (bx - mind.bx) * q2; mind.by += (by - mind.by) * q2;
 const bob = Math.sin(froze * 1.3) * 3, x = mind.x, y = mind.y + bob, lo = y + (mind.h || 46) / 2 + 6;
@@ -867,7 +978,7 @@ slab(3); cross(2);
 [36.8, 39.4, 42].forEach((x, n) => { const op = sm(0.52 + n * 0.06, 0.6 + n * 0.06, p[3]);
 it.push({ o: x + 17.9, f: () => box(x, 18, UP, 0.6, 0.6, 3.1, LITE, hv) });
 it.push({ o: x + 20.2, f: () => box(x, 20, UP + mix(0.35, 2.5, op), 0.42, 3.5, 0.6, op > 0.5 ? GLD : SHUT, hv) });
-it.push({ o: x + 22.1, f: () => { box(x, 22, UP, 0.6, 0.6, 3.1, LITE, hv); tag(x, 22, UP + 4, GATE[n], see(3) * sm(0.03, 0.1, p[3]), op > 0.5); } }); });
+it.push({ o: x + 22.1, f: () => { box(x, 22, UP, 0.6, 0.6, 3.1, LITE, hv); tag(x, 22, UP + 4, GATE[n], see(3) * sm(0.03, 0.1, p[3]) * (mob ? 1 - sm(0.8, 0.87, p[3]) : 1), op > 0.5); } }); });
 it.push({ o: 63, f: () => { box(44.7, 20, UP, 2.1, 3, 1.2, GLD, sm(0.68, 0.78, p[3]) * hv, null); tag(44.7, 20, UP + 3.8, 'Signed', see(3) * sm(0.86, 0.92, p[3]), 1); } });
 group(3, it); }
 if (over > 0.02) { C.forEach((c, k) => tag(c[0] + (k === 1 ? 1 : 0), c[1] - (k === 0 ? 1 : 0), c[2] + (S.q > 0 ? 5.4 : 3), NAME[k], over, S.q > 0)); if (S.q === 0) tag(b.x, b.y, b.z + 3, 'Your deal', over, 0); }
@@ -875,8 +986,8 @@ drawTags();
 g.globalCompositeOperation = 'destination-out'; cuts.forEach(([x, y, w, h, q]) => { g.fillStyle = q; g.fillRect(x, y, w, h); }); g.globalCompositeOperation = 'source-over';
 };
 const loop = (ms) => { raf = 0; if (!seenW) return; tick2(ms); if (refit) { refit = false; fit(); } else read(); draw(ms); if (live) raf = requestAnimationFrame(loop); };
-const eye = new IntersectionObserver((es) => { seenW = es[es.length - 1].isIntersecting; root.classList.toggle('busy', seenW && live); if (seenW && !raf) { last = performance.now(); if (fly) { clock = fly.to; pos = spot(clock); fly = null; } raf = requestAnimationFrame(loop); } }, { threshold: 0.3 });
-eye.observe(pin);
+const seen2 = new Map(), eye = new IntersectionObserver((es) => { es.forEach((e) => seen2.set(e.target, e.isIntersecting)); seenW = [...seen2.values()].some(Boolean); root.classList.toggle('busy', seenW && live); if (seenW && !raf) { last = performance.now(); if (fly) { clock = fly.to; pos = spot(clock); fly = null; } raf = requestAnimationFrame(loop); } }, { threshold: 0.3 });
+eye.observe(pin); eye.observe(deck);
 // anything moving elsewhere on the page rests while it is out of sight
 const nap = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('asleep', !e.isIntersecting)));
 root.querySelectorAll('.cases, .fore').forEach((e) => nap.observe(e)); off.push(() => nap.disconnect());
